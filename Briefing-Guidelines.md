@@ -25,8 +25,8 @@
 - **Composition**
 - **Disposition**
 - **Strength**
-- **Most Probable Course of Action**
-- **Most Dangerous Course of Action**
+- _Most Probable Course of Action_
+- _Most Dangerous Course of Action_
 
 #### **Friendly Forces**
 - **Higher Unit’s Mission**
@@ -45,14 +45,13 @@ Clearly and concisely state the mission in one sentence. (Who, What, Where, When
 ### **Execution**
 
 - **Concept of the Operation**
-- **Commander’s Intent**
-- **Center of Gravity**
-- **Desired End State**
-- **Concept of the Operations**
-- **Scheme of Maneuver**
-- **Fire Support Plan**
-- **Tasks**
-- **Coordinating Instructions**
+_- **Commander’s Intent**_
+_- **Desired End State**_
+_- **Concept of the Operations**_
+_- **Scheme of Maneuver**_
+_- **Fire Support Plan**_
+_- **Tasks**_
+_- **Coordinating Instructions**_
 
 ---
 
