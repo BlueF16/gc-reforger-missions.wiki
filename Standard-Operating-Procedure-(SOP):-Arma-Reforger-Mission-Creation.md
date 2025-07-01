@@ -43,6 +43,6 @@ This Standard Operating Procedure (SOP) outlines the naming conventions, structu
 ### 3.2 Mission Content Requirements
 - **3.2.1** Missions must use addons dependent on **GC Core**. Missions utilizing addons outside of GC Core may not be approved.
 - **3.2.2** TVT, COOP, and COTVT missions must feature **objective-based gameplay**.
-- **3.2.3** Frameworks not utilizing the **TILW Framework** are subject to **Admin approval**.
+- **3.2.3** Missions not utilizing the **TILW Framework** are subject to **Admin approval**.
 - **3.2.4** Missions must clearly state if any **unusual settings** are enforced upon players.
 - **3.2.5** **Meeting Engagement** missions must feature complex, multi-faceted objectives that go beyond basic attack-and-defend scenarios. These should ensure engaging and purposeful gameplay for both sides, encouraging **strategic decision-making and interaction** beyond simple firefight mechanics.
