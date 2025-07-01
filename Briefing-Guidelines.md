@@ -85,6 +85,8 @@ Clearly and concisely state the mission in one sentence. (Who, What, Where, When
 - **Recognition Signals**
 - **Special Instructions for RTO**
 
+---
+
 #### **Mission Notes**
 - **Overview**
 - **End Conditions**
