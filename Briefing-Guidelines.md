@@ -20,11 +20,11 @@ Explain the Structure of the Player's Unit
 
 #### **3. Attachments / Detachments**
 
----
+
 
 ### **3. Mission**
 
----
+
 
 ### **4. Execution**
 
@@ -42,7 +42,7 @@ Explain the Structure of the Player's Unit
 
 #### _d. Coordinating Instructions_
 
----
+
 
 ### *5. Service Support* _(optional section, include if relevant)_
 
@@ -56,7 +56,7 @@ Explain the Structure of the Player's Unit
 
 #### *3. Personnel*
 
----
+
 
 ### **6. Command and Signal**
 
