@@ -29,7 +29,7 @@ Explain the Structure of the Player's Unit
 
 
 ### **3. Mission**
-
+Mission, a clear, concise statement of the unit’s task and the purpose for performing it (who, what, why, where, how). This should always be stated twice in full, and will ideally use appropriate prowords for the tasks involved. It should also provide a hard time for mission end, in this case formatted as ‘NLT 1300 Hours’ or something substantially similar.
 
 ***
 
