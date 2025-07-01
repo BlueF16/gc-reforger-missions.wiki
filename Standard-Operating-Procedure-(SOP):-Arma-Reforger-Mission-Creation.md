@@ -1,5 +1,3 @@
-# Standard Operating Procedure (SOP): Arma Reforger Mission Creation
-
 This Standard Operating Procedure (SOP) outlines the naming conventions, structure, mission requirements, testing criteria, and mission type identifiers used in the creation of Arma Reforger missions for consistency and integration within the community.
 
 ---
