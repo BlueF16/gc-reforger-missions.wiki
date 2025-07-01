@@ -58,7 +58,6 @@ Clearly and concisely state the mission in one sentence. (Who, What, Where, When
 
 ### **Service Support**
 
-#### **General**
 - **Resupply Points**
 - **Casualty and Damaged Equipment**
 - **Material and Services**
@@ -86,3 +85,8 @@ Clearly and concisely state the mission in one sentence. (Who, What, Where, When
 - **Recognition Signals**
 - **Special Instructions for RTO**
 
+#### **Mission Notes**
+- **Overview**
+- **End Conditions**
+- **Time Limit**
+- **Mission Maker Intent with regards to GMs**  (ie. This mission is not to be Game Mastered)
