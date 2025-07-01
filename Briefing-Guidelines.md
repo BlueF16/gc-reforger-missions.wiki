@@ -9,7 +9,7 @@
 - All briefing items must be **clearly stated**, regardless of whether they are mandatory or optional.
 - The structure below applies to **conventional forces**. Non-conventional (insurgent) forces may use a more flexible format but **must include** clear **Situation**, **Mission**, and **Execution** sections.
 - **Radio signals/frequencies**, if applicable, must be presented in **chart form** for clarity, regardless of faction type.
-- Usage of the **provided briefing template** is strongly encouraged for conventional forces, though it may be adapted as needed.
+- Usage of the **provided briefing template** is strongly encouraged for conventional forces, though it may be adapted as needed according to faction.
 
 ---
 
