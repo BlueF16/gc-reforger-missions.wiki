@@ -1,93 +1,77 @@
-# Briefing Guidelines
-
-## Formatting Standards
-
-- **Bold items** shall be provided by the **mission maker** in the mission briefing.
-- *Italicized items* are **optional** and may be included at the **mission maker’s discretion**.
-- Items **not bolded** are to be provided by the **mission commander** during the in-game briefing. The mission maker shall ensure that sufficient information (via map or written text) is available for the commander to brief these items effectively. These may be marked with “Mission commander’s discretion” or a similar note.
-- **Appendices**, background, and additional context ("fluff") may be added by the mission maker, provided they are formatted appropriately.
-- All briefing items must be **clearly stated**, regardless of whether they are mandatory or optional.
-- The structure below applies to **conventional forces**. Non-conventional (insurgent) forces may use a more flexible format but **must include** clear **Situation**, **Mission**, and **Execution** sections.
-- **Radio signals/frequencies**, if applicable, must be presented in **chart form** for clarity, regardless of faction type.
-- Usage of the **provided briefing template** is strongly encouraged for conventional forces, though it may be adapted as needed according to faction.
-
----
-
 ## Briefing Contents
 
-### **Task Organization**
+### **1. Task Organization**
 
 ---
 
-### **Situation**
+### **2. Situation**
 
-#### **Enemy Forces**
-- **Composition**
-- **Disposition**
-- **Strength**
-- _Most Probable Course of Action_
-- _Most Dangerous Course of Action_
+#### _1. Enemy Forces_
+- _a. Composition_
+- _b. Disposition_
+- _c. Strength_
+- _d. Most Probable Course of Action_
+- _e. Most Dangerous Course of Action_
 
-#### **Friendly Forces**
-- **Higher Unit’s Mission**
-- **Composition**
-- **Supporting Fires**
-- **Attachments / Detachments**
+#### _2. Friendly Forces_
+- _a. Higher Unit’s Mission_
+- _b. Composition_
+- _c. Supporting Fires_
 
----
-
-### **Mission**
-
-Clearly and concisely state the mission in one sentence. (Who, What, Where, When, and Why)
+#### **3. Attachments / Detachments**
 
 ---
 
-### **Execution**
-
-- **Concept of the Operation**
-_- **Commander’s Intent**_
-_- **Desired End State**_
-_- **Concept of the Operations**_
-_- **Scheme of Maneuver**_
-_- **Fire Support Plan**_
-_- **Tasks**_
-_- **Coordinating Instructions**_
+### **3. Mission**
 
 ---
 
-### **Service Support**
+### **4. Execution**
 
-- **Resupply Points**
-- **Casualty and Damaged Equipment**
-- **Material and Services**
-- **Medical Evacuation**
-- **Subsistence**
-- **Personnel**
+#### **1. Concept of the Operation**
 
----
+- **a. Commander’s Intent**
+  - _1. Center of Gravity_
+  - _2. Desired End State_
 
-### **Command and Signal**
+- _b. Concept of the Operations_
+  - _1. Scheme of Maneuver_
+  - _2. Fire Support Plan_
 
-#### **Command**
-- **Higher Unit’s CP**
-- **Key Personnel and CP Locations** (During movement, at ORP, on OBJ)
-- **Succession of Command**
+#### _c. Tasks_
 
-#### **Signal**
-- **Frequencies**
-- **Callsigns**
-- **Pyrotechnics and Signals**
-- **Codewords**
-- **Challenge and Password**
-- **Number Combination**
-- **Running Password**
-- **Recognition Signals**
-- **Special Instructions for RTO**
+#### _d. Coordinating Instructions_
 
 ---
 
-#### **Mission Notes**
-- **Overview**
-- **End Conditions**
-- **Time Limit**
-- **Mission Maker Intent with regards to GMs**  (ie. This mission is not to be Game Mastered)
+### *5. Service Support* _(optional section, include if relevant)_
+
+#### *1. General*
+- _a. Resupply Points_
+- _b. Casualty and Damaged Equipment_
+
+#### *2. Material and Services*
+- _a. Medical Evacuation_
+- _b. Subsistence_
+
+#### *3. Personnel*
+
+---
+
+### **6. Command and Signal**
+
+#### **1. Command**
+- _a. Higher Unit’s CP_
+- _b. Key Personnel and CP during movement, at ORP, on OBJ._
+- _c. Succession of Command_
+
+#### **2. Signal**
+- **a. Frequencies**
+- **b. Callsigns**
+- **c. Pyrotechnics and Signals**
+- **d. Codewords**
+- **e. Challenge and Password**
+- **f. Number Combination**
+- **g. Running Password**
+- **h. Recognition Signals**
+- **i. Special Instructions for RTO**
