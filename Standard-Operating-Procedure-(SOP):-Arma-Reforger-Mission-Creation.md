@@ -35,7 +35,7 @@ This Standard Operating Procedure (SOP) outlines the naming conventions, structu
 ## 3. Mission Requirements
 
 ### 3.1 Mission Structure Requirements
-- **3.1.1** A clear, concise briefing as per the briefing guideline.
+- **3.1.1** A clear, concise briefing as per the [briefing guideline](https://github.com/BlueF16/gc-reforger-missions/wiki/Briefing-Guidelines).
 - **3.1.2** Logical objectives clearly stated in the briefing.
 - **3.1.3** Means to accomplish said objectives must be provided.
 - **3.1.4** Reasonable loss or end conditions must be defined.
